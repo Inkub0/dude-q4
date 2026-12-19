@@ -74,6 +74,11 @@ GetGameAPI
 ============
 */
 
+// DUDE: the DUDE release this library is built against (DUDE's framework/DudeVersion.h): the engine offers the
+// matching release's library when the numbers differ
+#include "framework/DudeVersion.h"
+DUDE_DEFINE_GAME_LIBRARY_VERSION()
+
 #if __GNUC__ >= 4
 #pragma GCC visibility push(default)
 #endif
